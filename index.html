@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!-- Copyright (c) 2026 John Beimfohr. All rights reserved. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Night Ledger — mood board, brief, mockups</title>
+  <style>
+    :root { --ink:#1b1714; --paper:#f3ece1; --card:#fffaf3; --line:#d8cbb8; --wine:#6d2f3c; --gold:#b08948; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: Georgia, serif; background:var(--paper); color:var(--ink); }
+    header, main { padding: 0.7rem 1.3rem; }
+    h1 { margin:0; }
+    .muted { color:#6a5e52; }
+    h2 { margin: 0.7rem 0 0.45rem; }
+    header { padding-bottom: 0; }
+    main { padding-top: 0.2rem; }
+    .board { display:grid; grid-template-columns: repeat(4, 1fr); gap:0.7rem; }
+    .swatch, .tile { border-radius:12px; min-height:72px; padding:0.55rem; color:#fff; }
+    .brief, .screens { display:grid; grid-template-columns: 1fr 1fr; gap:1rem; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:1rem; }
+    .phone { background:#1b1714; color:#f3ece1; border-radius:22px; padding:0.7rem; min-height: 150px; }
+    .phone h3 { margin:0.2rem 0 0.6rem; }
+    .row { background:#2a2420; border-radius:10px; padding:0.55rem; margin:0.4rem 0; }
+    ul { padding-left: 1.1rem; }
+    @media (max-width: 860px) { .board, .brief, .screens { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .board, .brief, .screens { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Night Ledger</h1>
+    <p class="muted">Mood board, design brief, and mockups for a closing-shift notebook used by small cafe teams.</p>
+  </header>
+  <main>
+    <h2>Mood board</h2>
+    <div class="board">
+      <div class="swatch" style="background:#6d2f3c">Wine cloth<br>#6D2F3C</div>
+      <div class="swatch" style="background:#b08948">Lamp gold<br>#B08948</div>
+      <div class="swatch" style="background:#1b1714">Night ink<br>#1B1714</div>
+      <div class="swatch" style="background:#f3ece1;color:#1b1714;border:1px solid #d8cbb8">Paper<br>#F3ECE1</div>
+      <div class="tile" style="background:#3d4a3a">Handwritten close notes on a lined pad</div>
+      <div class="tile" style="background:#4a3b32">Warm pendant light over a steel counter</div>
+      <div class="tile" style="background:#2c3330">Quiet type, wide margins, no neon</div>
+      <div class="tile" style="background:#5a4636">One accent for unfinished tasks</div>
+    </div>
+    <p class="muted">Patterns named from the board: dark ground, cream paper cards, one wine accent, serif titles, short labels, large tap targets for a tired close.</p>
+
+    <h2>Design brief</h2>
+    <div class="brief">
+      <div class="card">
+        <h3>Who and what</h3>
+        <p>Night Ledger is for two-to-six person cafe teams who close after 9 p.m. It records leftover pastry, cash drawer notes, and tomorrow’s prep in one short list.</p>
+      </div>
+      <div class="card">
+        <h3>Look and rules</h3>
+        <ul>
+          <li>Colors: night ink, paper, wine, lamp gold.</li>
+          <li>Type: Georgia titles, system sans for labels.</li>
+          <li>Spacing: roomy rows, one task per line.</li>
+          <li>Feel: a paper close sheet under a warm lamp, not a dashboard.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h2>App description</h2>
+    <div class="card">
+      <p>Night Ledger helps a closing barista finish the shift without hunting through chat threads. The first screen shows tonight’s open items. A second screen captures a leftover count. A third screen hands a short note to the morning opener.</p>
+    </div>
+
+    <h2>Mockup screens</h2>
+    <div class="screens">
+      <div class="phone">
+        <div class="muted">Tonight</div>
+        <h3>Close list</h3>
+        <div class="row">Wipe steam wand</div>
+        <div class="row">Count pastry case · 7 left</div>
+        <div class="row">Note for morning: oat milk low</div>
+      </div>
+      <div class="phone">
+        <div class="muted">Handoff</div>
+        <h3>Morning note</h3>
+        <div class="row">Drawer counted by Juniper</div>
+        <div class="row">Card reader slow after 8</div>
+        <div class="row">Save the rye heels</div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
